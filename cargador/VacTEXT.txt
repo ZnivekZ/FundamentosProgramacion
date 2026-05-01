@@ -1,0 +1,7 @@
+Anti 2 Antigripal     
+HepA 3 Hepatitis A    
+Poli 3 Poliomelitis   
+Meni 4 Meningitis     
+HepB 2 Hepatitis B    
+Rota 1 Rotavirus      
+Tube 3 Tuberculosis   
